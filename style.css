@@ -1,0 +1,51 @@
+body {
+    padding: 0;
+    margin: 0;
+    background-color: rgb(255, 248, 240);
+}
+h2 {
+    font-size: 3vw;
+    text-align: center;
+}
+.header {
+    font-size: 5vw;
+    text-align: center;
+
+}
+.general-info {
+    font-size: 2vw;
+    text-align: center;
+}
+.our-works__link {
+    font-size: 2vw;
+    text-align: center;
+}
+.our-works__list {
+    display: flex;
+    justify-content: space-around;
+}
+.footer {
+    background-color: rgb(27, 27, 27);
+    margin: 0;
+    display: flex;
+    justify-self: center;
+    width: 100%;
+    flex-direction: column;
+}
+.footer__header {
+    color: rgb(180, 178, 178);
+}
+.footer__info {
+    
+}
+.footer__container {
+    display: flex;
+    justify-content: center;
+
+}
+.footer__text {
+    color: rgb(180, 178, 178);
+    display: flex;
+    gap: 0.5vw;
+    font-size: 1vw;
+}
