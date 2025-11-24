@@ -43,6 +43,7 @@ h2 {
     justify-content: space-evenly;
     list-style-type: none;
     margin-bottom: 1.3vw;
+    padding: 0;
 }
 .our-works__item {
     border: 0.5vw solid rgb(27, 27, 27);
