@@ -1,30 +1,74 @@
+html {
+    height: 100%;
+}
 body {
     padding: 0;
     margin: 0;
     background-color: rgb(255, 248, 240);
+    height: 100%;
+}
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+.content {
+    flex: 1 0 auto;
 }
 h2 {
     font-size: 3vw;
     text-align: center;
+}
+.header__container {
+    display: flex;
+    justify-content: center;
+}
+.header__image {
+    width: 10vw;
+    height: 10vw;
 }
 .header {
     font-size: 5vw;
     text-align: center;
 
 }
+
+
 .general-info {
-    font-size: 2vw;
-    text-align: center;
-}
-.our-works__link {
     font-size: 2vw;
     text-align: center;
 }
 .our-works__list {
     display: flex;
-    justify-content: space-around;
+    justify-content: space-evenly;
+    list-style-type: none;
+    margin-bottom: 1.3vw;
 }
+.our-works__item {
+    border: 0.5vw solid rgb(27, 27, 27);
+    border-radius: 1vw;
+    padding: 1vw;
+}
+.our-works__link {
+    font-size: 2vw;
+    text-align: center;
+    color: black;
+    text-decoration: none;
+}
+.our-works__text {
+    border: 0.1vw solid rgb(27, 27, 27);
+    border-radius: 1vw;
+    padding: 1vw;
+    background-color: rgb(27, 27, 27);
+    color: rgb(180, 178, 178);
+}
+.our-works__img {
+    width: 15vw;
+}
+
+
 .footer {
+    flex: 0 0 auto;
     background-color: rgb(27, 27, 27);
     margin: 0;
     display: flex;
@@ -35,9 +79,6 @@ h2 {
 .footer__header {
     color: rgb(180, 178, 178);
 }
-.footer__info {
-    
-}
 .footer__container {
     display: flex;
     justify-content: center;
@@ -47,5 +88,6 @@ h2 {
     color: rgb(180, 178, 178);
     display: flex;
     gap: 0.5vw;
-    font-size: 1vw;
+    font-size: 2vw;
+    margin: 1vw;
 }
